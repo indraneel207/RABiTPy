@@ -68,7 +68,7 @@ Each class in the workflow passes its output to the next class, ensuring a seaml
 
 - Indraneel Vairagare (indraneel207@gmail.com)
 - Samyabrata Sen (ssen31@asu.edu)
-- Jitendrapuri Gosai (jgosai@asu.edu ; jpgosai@gmail.com)
+- Jitendrapuri Gosai (jgosai@asu.edu ; jpgosai@gmail.com) 
 - Abhishek Shrivastava (ashrivastava@asu.edu)
 
 ## License
